@@ -7,21 +7,21 @@ export default function Page() {
     return (
         <div className={styles.container}>
             <main className="dark text-foreground bg-background">
-                <Image src={'/logo3500x2200.svg'} alt={'TYIC Logo'} height={455} width={286} priority
+                <Image src={'./logo3500x2200.svg'} alt={'TYIC Logo'} height={455} width={286} priority
                        style={{borderRadius: '20px'}}/>
 
                 <hr style={{width: "100%"}}/>
                 <h1 style={{margin: 0}}>相關連結</h1>
                 <div className={styles.grid}>
                     <a href="https://www.instagram.com/tyic_4th/" className={styles.card}>
-                        <Image src={'/instagram_logo.svg'} alt={'Instagram Logo'} height={24}
+                        <Image src={'./instagram_logo.svg'} alt={'Instagram Logo'} height={24}
                                width={24} style={{margin: '0 5px 0 0'}}/>
                         <h2 style={{display: 'inline-block'}}>Instagram &rarr;</h2>
                         <p>歡迎追蹤我們的 IG 喔！</p>
                     </a>
 
                     <a href="https://github.com/TYSHIC" className={styles.card}>
-                        <Image src={'/github_logo.svg'} alt={'Github Logo'} height={24}
+                        <Image src={'./github_logo.svg'} alt={'Github Logo'} height={24}
                                width={24} style={{margin: '0 5px 0 0'}}/>
                         <h2 style={{display: 'inline-block'}}>Github &rarr;</h2>
                         <p>歡迎追蹤我們的 Github 喔！</p>
